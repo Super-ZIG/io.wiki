@@ -3,7 +3,7 @@
 
 ---
 
-- ## Add the dependency to `build.zig.zon`:
+- ## Add the dependency to `build.zig.zon`
 
     > **Replace** `_version` _with_ **last version**.
 
@@ -20,7 +20,7 @@
     };
     ```
 
-- ## Modify your `build.zig` file:
+- ## Modify your `build.zig` file
 
     > Add the following after declaring the executable. 
 
@@ -34,7 +34,7 @@
     exe.root_module.addImport("io", io.module("io"));
     ```
 
-- ## Import the library in your code:
+- ## Import the library in your code
 
     ```zig
     const io = @import("io");
