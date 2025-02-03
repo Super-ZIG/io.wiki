@@ -37,7 +37,7 @@ This project is licensed under the [MIT License](https://github.com/Super-ZIG/io
 ## Contact
 For any inquiries or feedback, feel free to reach out:
 - Github: [maysara-elshewehy](https://github.com/maysara-elshewehy)
-- Email: [maysara.elshewehy@gmail.com](maysara.elshewehy@gmail.com)
+- Email: maysara.elshewehy@gmail.com
 
 ## Additional Resources
 - [SuperZIG](https://github.com/Super-ZIG)
