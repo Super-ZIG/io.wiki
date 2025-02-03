@@ -1,7 +1,4 @@
-# Installation Guide for SuperZIG I/O Library
-
-## Prerequisites
-Before you begin, ensure you have the following installed:
+> Before you begin, ensure you have the following installed:
 - [Zig Language](https://ziglang.org/download/) (version 0.0.13 or later)
 
 ---
