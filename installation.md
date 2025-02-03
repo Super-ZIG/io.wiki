@@ -3,22 +3,16 @@
 
 ---
 
-- ## Add the dependency to `build.zig.zon`
-
+- ## Add the dependency to your `build.zig.zon`
+    
+    ```bash
+    zig fetch --save=io https://github.com/Super-ZIG/io/archive/refs/tags/_version.tar.gz
+    ```    
+    
     > **Replace** `_version` _with_ **last version**.
+    
+    > After running the command below the lib will be added to your `build.zig.zon` file. 
 
-    > **Replace** `_hash` _with_ **hash provided by zig builder**.
-
-    ```zig
-    .dependencies = 
-    .{
-        .io = 
-        .{
-            .url    = "https://github.com/Super-ZIG/io/archive/refs/tags/_version.tar.gz",
-            .hash   = "_hash"
-        },
-    };
-    ```
 
 - ## Modify your `build.zig` file
 
