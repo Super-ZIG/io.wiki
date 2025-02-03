@@ -13,8 +13,8 @@ The SuperZIG I/O Library is a powerful and efficient library designed for compre
 ## Getting Started
 To get started with the SuperZIG I/O Library, check out the following sections:
 - [Installation](installation.md)
-- [Usage Examples](usage-examples.md)
-- [Performance Benchmarks](benchmarks.md)
+- [Documents/Examples](https://super-zig.github.io/io/)
+- [Benchmarks](https://github.com/Super-ZIG/io/blob/main/bench/index.md)
 
 ## Contributing
 We welcome contributions! If you're interested in contributing to the SuperZIG I/O Library, please read our [Contributing Guidelines](contributing.md).
@@ -34,7 +34,7 @@ For any inquiries or feedback, feel free to reach out:
 - Email: [maysara.elshewehy@gmail.com](maysara.elshewehy@gmail.com)
 
 ## Additional Resources
-- [SuperZIG Documentation](https://super-zig.github.io/io/)
-- [Zig Language Documentation](https://ziglang.org/documentation/master/)
+- [SuperZIG](https://github.com/Super-ZIG)
+- [Zig Language](https://ziglang.org/)
 
 Thank you for visiting the SuperZIG I/O Library Wiki! We hope you find it helpful and informative. Happy coding! 🎉
