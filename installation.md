@@ -6,10 +6,10 @@
 - ## Add the dependency to your `build.zig.zon`
     
     ```bash
-    zig fetch --save=io https://github.com/Super-ZIG/io/archive/refs/tags/_version.tar.gz
+    zig fetch --save=io https://github.com/Super-ZIG/io/archive/refs/tags/dev.tar.gz
     ```    
     
-    > **Replace** `_version` _with_ **last version**.
+    > Replace `dev` with the last version.
     
     > After running the command below the lib will be added to your `build.zig.zon` file. 
 
