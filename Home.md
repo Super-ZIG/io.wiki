@@ -11,7 +11,7 @@
 
 ## Getting Started
 To get started with the SuperZIG I/O Library, check out the following sections:
-- [Installation](installation.md)
+- [Installation](installation)
 - [Documents/Examples](https://super-zig.github.io/io/)
 - [Benchmarks](https://github.com/Super-ZIG/io/blob/main/bench/index.md)
 
