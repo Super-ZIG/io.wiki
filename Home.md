@@ -17,7 +17,14 @@ To get started with the SuperZIG I/O Library, check out the following sections:
 - [Benchmarks](https://github.com/Super-ZIG/io/blob/main/bench/index.md)
 
 ## Contributing
-We welcome contributions! If you're interested in contributing to the SuperZIG I/O Library, please read our [Contributing Guidelines](contributing.md).
+> Contributions are always welcome! Feel free to open issues, fork the repository, or submit pull requests.
+
+- Fork the project.
+- Create your feature branch.
+- Write tests and benchamrks if necessary.
+- Commit your changes.
+- Push to the branch.
+- Open a pull request.
 
 ## FAQ
 Have questions? Check out our [Frequently Asked Questions](#) section for answers to common queries.
