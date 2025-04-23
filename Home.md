@@ -1,46 +1,28 @@
-> The SuperZIG I/O Library is a powerful and efficient library designed for comprehensive input and output operations within the SuperZIG framework.
+# SuperZIG io Library
 
-> It provides full Unicode support and is optimized for performance, making it an ideal choice for applications that require extensive text processing and data handling.
+Welcome to the official wiki for SuperZIG's io library.
 
-## Features
-- **Full Unicode Support:** Handle multilingual texts with ease, including complex characters.
-- **High Performance:** Outperforms competitors by up to **488x faster** in various operations.
-- **Flexible Functions:** Includes data types for strings, bytes, and more, with a comprehensive set of functions for reading, writing, and manipulating data.
-- **Comprehensive Testing:** Ensures stability with CI status on GitHub.
-- **Thorough Documentation:** Easy-to-follow documentation available on GitHub Pages.
+This lightweight library provides I/O utilities for the SuperZIG framework.
 
-## Getting Started
-To get started with the SuperZIG I/O Library, check out the following sections:
-- [Installation](installation)
-- [Documents/Examples](https://super-zig.github.io/io/)
-- [Benchmarks](https://github.com/Super-ZIG/io/blob/main/bench/index.md)
+## Overview
+
+SuperZIG io is designed to make input/output operations simple and efficient within the SuperZIG ecosystem. It handles common I/O tasks with a clean, straightforward API.
+
+## Quick Links
+
+- [Installation](./installation)
+- [GitHub Repository](https://github.com/Super-ZIG/io)
+- [Documentation](https://super-zig.github.io/io/)
+- [Development Videos](https://www.youtube.com/playlist?list=PLSM9kl8LlQw9cr-MsLFXGdYj98ujkIuzI)
+
+## Development Status
+
+The library is currently under active development:
+- Latest stable version: 0.0.7
+- Current development version: 0.0.8-dev.1
+
+Development progress for version 0.0.8 is being documented through a series of YouTube videos, with the repository being updated incrementally.
 
 ## Contributing
-> Contributions are always welcome! Feel free to open issues, fork the repository, or submit pull requests.
 
-- Fork the project.
-- Create your feature branch.
-- Write tests and benchamrks if necessary.
-- Commit your changes.
-- Push to the branch.
-- Open a pull request.
-
-## FAQ
-Have questions? Check out our [Frequently Asked Questions](#) section for answers to common queries.
-
-## Changelog
-Stay updated with the latest changes and improvements in our [Changelog](https://github.com/Super-ZIG/io/blob/main/CHANGES.md).
-
-## License
-This project is licensed under the [MIT License](https://github.com/Super-ZIG/io/blob/main/LICENSE).
-
-## Contact
-For any inquiries or feedback, feel free to reach out:
-- Github: [maysara-elshewehy](https://github.com/maysara-elshewehy)
-- Email: maysara.elshewehy@gmail.com
-
-## Additional Resources
-- [SuperZIG](https://github.com/Super-ZIG)
-- [Zig Language](https://ziglang.org/)
-
-Thank you for visiting the SuperZIG I/O Library Wiki! We hope you find it helpful and informative. Happy coding! 🎉
+Contributions are welcome! Please feel free to submit a Pull Request.
