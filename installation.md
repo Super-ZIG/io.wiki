@@ -1,3 +1,5 @@
+<!----------------------------------- --- ----------------------------------->
+
 # Installation
 
 > Setting up SuperZIG's io library in your project is straightforward.
